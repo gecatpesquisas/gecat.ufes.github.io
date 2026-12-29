@@ -7,8 +7,8 @@ async function loadWorkingPapers(lang){
   if(!list) return;
 
   const labels = {
-    pt: { proceedings:'Anais (resumo)', program:'Programação ANPCONT', abstract:'Ver resumo', hide:'Ocultar resumo', ssrn:'SSRN', doi:'DOI', year:'Working Paper' },
-    en: { proceedings:'Proceedings (abstract)', program:'ANPCONT program', abstract:'Show abstract', hide:'Hide abstract', ssrn:'SSRN', doi:'DOI', year:'Working Paper' }
+    pt: { abstract:'Ver resumo', hide:'Ocultar resumo', ssrn:'SSRN', doi:'DOI', year:'Working Paper' },
+    en: { abstract:'Show abstract', hide:'Hide abstract', ssrn:'SSRN', doi:'DOI', year:'Working Paper' }
   }[lang];
 
   function slug(text){
@@ -29,8 +29,6 @@ async function loadWorkingPapers(lang){
         <div class="wp-actions">
           <button type="button" onclick="toggleWPAbstract('${id}', this, '${labels.abstract}', '${labels.hide}')">${labels.abstract}</button>
           ${p.pdf ? `<a href="${/^https?:/.test(p.pdf) ? p.pdf : base + p.pdf}" target="_blank" rel="noopener" data-goatcounter-click="wp-pdf-${safeSlug}">PDF</a>` : ''}
-          ${p.program ? `<a href="${p.program}" target="_blank" rel="noopener" data-goatcounter-click="wp-program-${safeSlug}">${labels.program}</a>` : ''}
-          ${p.proceedings ? `<a href="${p.proceedings}" target="_blank" rel="noopener" data-goatcounter-click="wp-proceedings-${safeSlug}">${labels.proceedings}</a>` : ''}
           ${p.ssrn ? `<a href="${p.ssrn}" target="_blank" rel="noopener" data-goatcounter-click="wp-ssrn-${safeSlug}">${labels.ssrn}</a>` : ''}
           ${p.doi ? `<a href="${p.doi}" target="_blank" rel="noopener" data-goatcounter-click="wp-doi-${safeSlug}">${labels.doi}</a>` : ''}
         </div>
