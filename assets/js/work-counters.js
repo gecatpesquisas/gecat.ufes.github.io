@@ -41,10 +41,10 @@
       const t = TEXT[lang];
       el.innerHTML = kinds.map((k, i) => {
         const n = nums[i] + (clicked[k + '-' + el.dataset.work] || 0);
-        return n ? `<span><svg viewBox="0 0 16 16" aria-hidden="true">${ICON[k]}</svg>${n.toLocaleString(t.locale)} ${t[k][n === 1 ? 0 : 1]}</span>` : '';
+        return `<span><svg viewBox="0 0 16 16" aria-hidden="true">${ICON[k]}</svg>${n.toLocaleString(t.locale)} ${t[k][n === 1 ? 0 : 1]}</span>`;
       }).join('');
       el.title = t.tip;
-      el.classList.toggle('is-ready', el.innerHTML !== '');
+      el.classList.add('is-ready');
     }));
   }
 
