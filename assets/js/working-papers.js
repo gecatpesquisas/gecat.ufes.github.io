@@ -1,7 +1,7 @@
 
 async function loadWorkingPapers(lang){
   const base = lang === 'en' ? '../' : '';
-  const response = await fetch(base + 'data/ssrn_papers.json');
+  const response = await fetch(base + 'data/ssrn_papers.json', { cache: 'no-cache' });
   const data = await response.json();
   const list = document.getElementById('working-paper-list');
   if(!list) return;
