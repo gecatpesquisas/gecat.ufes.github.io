@@ -24,8 +24,9 @@
       .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   }
   function read(path) {
+    // O "t" muda a cada hora, para o navegador não reter resposta velha.
     // 404 também traz JSON com zero; bloqueio ou opção desligada rejeita.
-    return fetch(BASE + encodeURIComponent(path) + '.json')
+    return fetch(BASE + encodeURIComponent(path) + '.json?t=' + Math.floor(Date.now() / 36e5))
       .then(r => { if (!r.ok && r.status !== 404) throw new Error(r.status); return r.json(); })
       .then(d => parseInt(String(d.count).replace(/\D/g, ''), 10) || 0);
   }
