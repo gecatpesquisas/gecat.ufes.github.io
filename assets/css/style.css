@@ -716,5 +716,21 @@ a{color:var(--teal)}
 .work-stats svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
 .site-total{margin-top:12px;font-size:.78rem;opacity:.65;font-variant-numeric:tabular-nums}
 
-/* menu com nove itens em uma linha no computador */
-@media(min-width:1100px){.site-links{gap:14px}.site-links a{letter-spacing:.02em}}
+/* chamada do caso Americanas na página inicial */
+.caso-wrap{margin-top:34px;margin-bottom:10px}
+.caso-slide{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding:44px 56px;background:#0e3a3f;color:#fff;text-decoration:none}
+.caso-text strong{display:block;font-weight:900;font-size:clamp(2rem,4.4vw,3.5rem);line-height:1.02;letter-spacing:-.03em}
+.caso-text>span{display:block;margin-top:18px;color:#d5e6e6;line-height:1.5;font-size:1.06rem}
+.caso-text em{display:inline-block;margin-top:22px;font-style:normal;font-weight:800;color:#d9f99d;border-bottom:2px solid #d9f99d;padding-bottom:3px}
+.caso-slide:hover em{border-bottom-width:4px;padding-bottom:1px}
+.caso-slide:focus-visible{outline:3px solid #8cc5c7;outline-offset:3px}
+.caso-figure small{display:block;color:#9cc3c4;font-size:.86rem}
+.caso-chart{display:block;width:100%;height:auto}
+.caso-line{stroke-dasharray:1}
+@media(prefers-reduced-motion:no-preference){
+  .caso-line{animation:caso-draw 7s ease-in-out infinite}
+  .caso-chart circle,.caso-chart circle+text{animation:caso-pop 7s infinite}
+}
+@keyframes caso-draw{0%{stroke-dashoffset:1}40%,100%{stroke-dashoffset:0}}
+@keyframes caso-pop{0%,38%{opacity:0}44%,100%{opacity:1}}
+@media(max-width:780px){.caso-slide{grid-template-columns:1fr;gap:22px;padding:30px 24px 24px}.caso-text>span{font-size:1rem;margin-top:14px}.caso-text em{margin-top:16px}}
