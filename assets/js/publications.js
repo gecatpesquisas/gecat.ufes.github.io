@@ -56,13 +56,14 @@ async function loadPublications(lang){
       const criterion = lang === 'en' ? p.criterion_en : p.criterion_pt;
       const id = slug(p.title);
       const actions = [
-        p.doi ? `<a href="${p.doi}" target="_blank" rel="noopener" data-goatcounter-click="publication-doi-${id}">${labels.doi}</a>` : '',
-        p.ssrn ? `<a href="${p.ssrn}" target="_blank" rel="noopener" data-goatcounter-click="publication-ssrn-${id}">${labels.ssrn}</a>` : '',
-        p.journal_url ? `<a href="${p.journal_url}" target="_blank" rel="noopener" data-goatcounter-click="publication-journal-${id}">${labels.journal}</a>` : '',
+        p.doi ? `<a href="${p.doi}" target="_blank" rel="noopener" data-work-event="acesso" data-goatcounter-click="publication-doi-${id}">${labels.doi}</a>` : '',
+        p.ssrn ? `<a href="${p.ssrn}" target="_blank" rel="noopener" data-work-event="acesso" data-goatcounter-click="publication-ssrn-${id}">${labels.ssrn}</a>` : '',
+        p.journal_url ? `<a href="${p.journal_url}" target="_blank" rel="noopener" data-work-event="acesso" data-goatcounter-click="publication-journal-${id}">${labels.journal}</a>` : '',
         `<a href="${scholarLink(p.title)}" target="_blank" rel="noopener" data-goatcounter-click="publication-scholar-${id}">${labels.scholar}</a>`
       ].join('');
-      return `<article class="publication-item"><div class="publication-topline"><span class="publication-year">${p.year}</span><span class="publication-status">${status}</span>${impactBadge(p)}</div><div class="publication-title">${p.title}</div><div class="publication-meta">${p.authors} · <em>${p.journal}</em></div><div class="publication-badges"><span>${area}</span><span>${p.indexing}</span>${metricBadges(p)}</div>${criterion ? `<div class="ranking-source">${criterion}</div>` : ''}<div class="publication-actions">${actions}</div></article>`;
+      return `<article class="publication-item"><div class="publication-topline"><span class="publication-year">${p.year}</span><span class="publication-status">${status}</span>${impactBadge(p)}</div><div class="publication-title">${p.title}</div><div class="publication-meta">${p.authors} · <em>${p.journal}</em></div><div class="publication-badges"><span>${area}</span><span>${p.indexing}</span>${metricBadges(p)}</div>${criterion ? `<div class="ranking-source">${criterion}</div>` : ''}<div class="publication-actions">${actions}</div>${workCounters.markup(workCounters.id(p), false)}</article>`;
     }).join('');
+    workCounters.watch(list);
   }
   [yearFilter, rankingFilter, areaFilter, searchInput].filter(Boolean).forEach(el => el.addEventListener('input', render));
   render();

@@ -27,15 +27,17 @@ async function loadWorkingPapers(lang){
         <div class="wp-authors">${p.authors}</div>
         ${venue ? `<div class="wp-authors"><em>${venue}</em></div>` : ''}
         <div class="wp-actions">
-          <button type="button" onclick="toggleWPAbstract('${id}', this, '${labels.abstract}', '${labels.hide}')">${labels.abstract}</button>
-          ${p.pdf ? `<a href="${/^https?:/.test(p.pdf) ? p.pdf : base + p.pdf}" target="_blank" rel="noopener" data-goatcounter-click="wp-pdf-${safeSlug}">PDF</a>` : ''}
-          ${p.ssrn ? `<a href="${p.ssrn}" target="_blank" rel="noopener" data-goatcounter-click="wp-ssrn-${safeSlug}">${labels.ssrn}</a>` : ''}
-          ${p.doi ? `<a href="${p.doi}" target="_blank" rel="noopener" data-goatcounter-click="wp-doi-${safeSlug}">${labels.doi}</a>` : ''}
+          <button type="button" data-work-event="acesso" onclick="toggleWPAbstract('${id}', this, '${labels.abstract}', '${labels.hide}')">${labels.abstract}</button>
+          ${p.pdf ? `<a href="${/^https?:/.test(p.pdf) ? p.pdf : base + p.pdf}" target="_blank" rel="noopener" data-work-event="download" data-goatcounter-click="wp-pdf-${safeSlug}">PDF</a>` : ''}
+          ${p.ssrn ? `<a href="${p.ssrn}" target="_blank" rel="noopener" data-work-event="acesso" data-goatcounter-click="wp-ssrn-${safeSlug}">${labels.ssrn}</a>` : ''}
+          ${p.doi ? `<a href="${p.doi}" target="_blank" rel="noopener" data-work-event="acesso" data-goatcounter-click="wp-doi-${safeSlug}">${labels.doi}</a>` : ''}
         </div>
+        ${workCounters.markup(workCounters.id(p), Boolean(p.pdf))}
         <div id="${id}" class="wp-abstract">${abstractText}</div>
       </article>
     `;
   }).join('');
+  workCounters.watch(list);
 }
 
 function toggleWPAbstract(id, btn, showLabel, hideLabel){

@@ -17,3 +17,9 @@ The color code is:
 
 Main complementary source:
 https://periodicos-adm.com/
+
+# View and download counters
+
+`assets/js/work-counters.js` shows, on each paper, how many visits opened it (`acesso-<id>`) and how many opened its PDF (`download-<id>`), using GoatCounter events. The numbers only appear when "Allow adding visitor counts on your website" is enabled in the GoatCounter settings, and may lag by up to four hours.
+
+The `<id>` comes from the title. If a title changes, add `"counter_id": "<old id>"` to that entry in the JSON file to keep its count.
