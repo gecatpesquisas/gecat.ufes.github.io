@@ -10,3 +10,24 @@ document.addEventListener('click', function (e) {
     event: true
   });
 });
+
+/* Total de acessos do site, no rodapé (soma do GoatCounter desde abril de 2026).
+   Se o contador não responder, o rodapé fica como está. */
+document.addEventListener('DOMContentLoaded', function () {
+  const footer = document.querySelector('.footer .wrap');
+  if (!footer) return;
+  const en = document.documentElement.lang.toLowerCase().startsWith('en');
+  fetch('https://gecat.goatcounter.com/counter/TOTAL.json?t=' + Math.floor(Date.now() / 36e5))
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => {
+      const n = parseInt(String(d.count).replace(/\D/g, ''), 10);
+      if (!n) return;
+      const line = document.createElement('div');
+      line.className = 'site-total';
+      line.textContent = en
+        ? n.toLocaleString('en-US') + ' site views since April 2026'
+        : n.toLocaleString('pt-BR') + ' acessos ao site desde abril de 2026';
+      footer.appendChild(line);
+    })
+    .catch(() => {});
+});
