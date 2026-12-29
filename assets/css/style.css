@@ -754,3 +754,17 @@ a{color:var(--teal)}
 .op-nota{max-width:720px;border-top:1px solid var(--line);margin-top:2.2rem;padding-top:1.2rem;color:var(--muted);font-size:.94rem}
 .op-nota p{margin:0 0 .9rem}
 @media (min-width:981px){.site-links{gap:14px}.site-links a{letter-spacing:.055em}}
+.op-ref{font-size:.68em;line-height:0;margin-left:1px}
+.op-ref a{text-decoration:none}
+.op-enquete{border:1px solid var(--line);background:#fff;padding:0 20px;margin:0 0 1.5rem}
+.op-enquete summary{cursor:pointer;padding:15px 0;color:var(--teal);font-weight:700}
+.op-enquete table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.4;margin:0 0 1rem}
+.op-enquete caption{text-align:left;color:var(--muted);font-size:.9rem;padding:0 0 .7rem}
+.op-enquete th,.op-enquete td{border-bottom:1px solid var(--line);padding:9px 0;text-align:right;vertical-align:top;font-weight:400;font-variant-numeric:tabular-nums}
+.op-enquete th:first-child{text-align:left;width:62%}
+.op-enquete thead th{font-weight:700}
+.op-barra{display:block;height:7px;min-width:1px;background:#8a949e;margin-top:6px}
+.op-enquete p{font-size:.92rem;margin:0 0 1rem}
+.op-nota h2{font-size:1.25rem;margin:0 0 .7rem}
+.op-fontes{margin:0 0 1rem;padding-left:1.35rem}
+.op-fontes li{margin:.45rem 0;scroll-margin-top:120px}
