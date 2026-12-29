@@ -2,6 +2,23 @@
   {
     "kind_pt": "Pesquisa",
     "kind_en": "Research",
+    "period": "2026–Atual",
+    "title_pt": "Ideologia política, política fiscal e comportamento tributário corporativo: implicações para sustentabilidade fiscal e governança",
+    "title_en": "Political ideology, fiscal policy, and corporate tax behavior: implications for fiscal sustainability and governance",
+    "call_pt": "Chamada CNPq Nº 23/2025 — Bolsas de Produtividade em Pesquisa (PQ)",
+    "call_en": "CNPq Call No. 23/2025 — Research Productivity Fellowships (PQ)",
+    "agency_pt": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
+    "agency_en": "National Council for Scientific and Technological Development (CNPq)",
+    "funding_pt": "Bolsa",
+    "funding_en": "Fellowship",
+    "status_pt": "Em andamento",
+    "status_en": "Ongoing",
+    "summary_pt": "Investiga como a ideologia política e as mudanças na política fiscal influenciam o comportamento tributário das empresas, com dados internacionais de empresas listadas e métodos de inferência causal.",
+    "summary_en": "Investigates how political ideology and changes in fiscal policy influence corporate tax behavior, using international data on listed firms and causal inference methods."
+  },
+  {
+    "kind_pt": "Pesquisa",
+    "kind_en": "Research",
     "period": "2025–Atual",
     "title_pt": "Mudança de governo e agressividade tributária: qual o impacto das políticas fiscais nas empresas listadas?",
     "title_en": "Change of government and tax aggressiveness: what is the impact of fiscal policies on listed firms?",
@@ -36,7 +53,7 @@
   {
     "kind_pt": "Pesquisa",
     "kind_en": "Research",
-    "period": "2023–Atual",
+    "period": "2023–2026",
     "title_pt": "Relatório de auditoria e decisão de investimentos: um estudo experimental com investidores não institucionais",
     "title_en": "Audit reporting and investment decisions: an experimental study with non-institutional investors",
     "call_pt": "Edital FAPES Nº 03/2023 — Bolsa Pesquisador Capixaba (BPC)",
@@ -45,8 +62,8 @@
     "agency_en": "Espírito Santo Research and Innovation Support Foundation (FAPES)",
     "funding_pt": "Bolsa",
     "funding_en": "Fellowship",
-    "status_pt": "Em andamento",
-    "status_en": "Ongoing",
+    "status_pt": "Concluído",
+    "status_en": "Completed",
     "summary_pt": "Analisa o efeito do conteúdo do relatório de auditoria sobre decisões de investimento de investidores não institucionais, considerando opinião do auditor, risco de descontinuidade e principais assuntos de auditoria.",
     "summary_en": "Analyzes the effect of audit report content on investment decisions by non-institutional investors, considering audit opinion, going concern risk, and key audit matters."
   },
