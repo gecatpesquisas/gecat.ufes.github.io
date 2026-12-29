@@ -1,24 +1,64 @@
 {
   "papers": [
     {
+      "abstract_id": "",
+      "year": "2026",
+      "title": "Resource Reallocation Without Productivity Gains? Evidence from Mergers and Acquisitions in Brazil",
+      "authors": "Marques, Vagner; Leal, Érika; Sousa, Erivelto Fioresi de",
+      "venue_pt": "54º Encontro Nacional de Economia (ANPEC), Foz do Iguaçu, 2026",
+      "venue_en": "54th Brazilian Economics Meeting (ANPEC), Foz do Iguaçu, 2026",
+      "ssrn": "",
+      "doi": "",
+      "abstract_pt": "Estima como fusões e aquisições se relacionam com a produtividade total dos fatores de companhias abertas brasileiras não financeiras entre 2010 e 2024, com estimadores de função de produção e diferenças em diferenças escalonado. Não encontra ganhos médios robustos de produtividade após as operações.",
+      "abstract_en": "This paper estimates how mergers and acquisitions relate to total factor productivity in Brazilian listed non-financial firms from 2010 to 2024, using production-function estimators and staggered difference-in-differences. It finds no robust average productivity gains after the deals."
+    },
+    {
+      "abstract_id": "",
+      "year": "2026",
+      "title": "Monitoring Escalation and Corporate Taxation: Evidence from Brazil's Large-Taxpayer Program",
+      "authors": "Marques, Vagner",
+      "venue_pt": "XX Congresso ANPCONT, Natal, 2026 · Indicado ao prêmio de melhor artigo de Auditoria e Tributos",
+      "venue_en": "XX ANPCONT Congress, Natal, 2026 · Nominated for the Best Paper Award in Auditing and Taxation",
+      "ssrn": "",
+      "doi": "",
+      "abstract_pt": "Analisa o programa de monitoramento de grandes contribuintes da Receita Federal com 311 empresas listadas na B3 entre 2010 e 2019 e diferenças em diferenças escalonado. A entrada no monitoramento diferenciado não altera, em média, a tributação das empresas, enquanto a passagem para o monitoramento especial está associada a uma carga tributária maior.",
+      "abstract_en": "This paper studies the large-taxpayer monitoring program of Brazil's federal tax authority using 311 firms listed on B3 from 2010 to 2019 and staggered difference-in-differences. Entry into differentiated monitoring shows no detectable average change in corporate taxation, while the move to special monitoring is associated with a higher tax burden."
+    },
+    {
       "abstract_id": "6555079",
-      "year": "2025",
-      "title": "Political Ideology, Fiscal Policy, and Corporate Tax Behavior: A Systematic Review",
-      "authors": "Marques, Vagner; Sousa, Erivelto Fioresi de; Leal, Erika",
+      "year": "2026",
+      "title": "The Political Economy of Corporate Tax Behavior: A Systematic Review",
+      "authors": "Marques, Vagner; Sousa, Erivelto Fioresi de; Leal, Érika",
+      "venue_pt": "XX Congresso ANPCONT, Natal, 2026 · Versão anterior no SSRN: “Political Ideology, Fiscal Policy, and Corporate Tax Behavior: A Systematic Review”",
+      "venue_en": "XX ANPCONT Congress, Natal, 2026 · Earlier version on SSRN: “Political Ideology, Fiscal Policy, and Corporate Tax Behavior: A Systematic Review”",
       "ssrn": "https://ssrn.com/abstract=6555079",
       "doi": "https://doi.org/10.2139/ssrn.6555079",
-      "abstract_pt": "Este working paper revisa sistematicamente a literatura sobre ideologia política, política fiscal e comportamento tributário corporativo, identificando evidências, lacunas teóricas e oportunidades para pesquisas futuras.",
-      "abstract_en": "This working paper systematically reviews the literature on political ideology, fiscal policy, and corporate tax behavior, identifying evidence, theoretical gaps, and opportunities for future research."
+      "abstract_pt": "Revisa 92 estudos quantitativos publicados entre 2010 e 2025 sobre como a ideologia política chega ao comportamento tributário das empresas por três canais: alíquotas, intensidade da fiscalização e acesso político.",
+      "abstract_en": "This paper reviews 92 quantitative studies published between 2010 and 2025 on how political ideology reaches corporate tax behavior through three channels: statutory rates, enforcement intensity, and political access."
     },
     {
       "abstract_id": "6569318",
       "year": "2026",
-      "title": "How Accounting Regulation Transmits Information to Capital Markets: Evidence from Revenue Recognition Reform",
+      "title": "How Revenue Recognition Reform Transmits Information to Capital Markets: A Systematic Review",
       "authors": "Marques, Vagner; Pain, Patrícia",
+      "venue_pt": "XX Congresso ANPCONT, Natal, 2026 · Versão anterior no SSRN: “How Accounting Regulation Transmits Information to Capital Markets: Evidence from Revenue Recognition Reform”",
+      "venue_en": "XX ANPCONT Congress, Natal, 2026 · Earlier version on SSRN: “How Accounting Regulation Transmits Information to Capital Markets: Evidence from Revenue Recognition Reform”",
       "ssrn": "https://ssrn.com/abstract=6569318",
       "doi": "https://doi.org/10.2139/ssrn.6569318",
-      "abstract_pt": "Este working paper investiga como mudanças na regulação contábil transmitem informação aos mercados de capitais, com foco na reforma do reconhecimento de receitas e seus efeitos informacionais.",
-      "abstract_en": "This working paper examines how accounting regulation transmits information to capital markets, focusing on revenue recognition reform and its informational effects."
+      "abstract_pt": "Sintetiza 32 estudos empíricos sobre a adoção da IFRS 15, publicados entre 2018 e 2025, e propõe um modelo que separa o canal de reporte do canal informacional pelos quais a norma afeta o mercado de capitais.",
+      "abstract_en": "This paper synthesizes 32 empirical studies on the adoption of IFRS 15, published between 2018 and 2025, and proposes a framework that separates the reporting and informational channels through which the standard affects capital markets."
+    },
+    {
+      "abstract_id": "",
+      "year": "2026",
+      "title": "Beyond Variables: An Essay on the Epistemology of Empirical Accounting Research",
+      "authors": "Marques, Vagner",
+      "venue_pt": "12º Accounting and Governance Conference (AGC), UnB, Brasília, 2026",
+      "venue_en": "12th Accounting and Governance Conference (AGC), UnB, Brasília, 2026",
+      "ssrn": "",
+      "doi": "",
+      "abstract_pt": "Ensaio teórico sobre a relação entre explicação teórica, validade de constructo e identificação causal na pesquisa contábil empírica. Defende que, quando teoria e constructo são frágeis, a identificação pode estimar com credibilidade a quantidade teórica errada.",
+      "abstract_en": "This theoretical essay examines how theoretical explanation, construct validity, and causal identification relate in empirical accounting research. It argues that when theory and constructs are weak, identification may credibly estimate the wrong theoretical quantity."
     }
   ]
 }
