@@ -28,7 +28,7 @@ async function loadWorkingPapers(lang){
         ${venue ? `<div class="wp-authors"><em>${venue}</em></div>` : ''}
         <div class="wp-actions">
           <button type="button" onclick="toggleWPAbstract('${id}', this, '${labels.abstract}', '${labels.hide}')">${labels.abstract}</button>
-          ${p.pdf ? `<a href="${p.pdf}" target="_blank" rel="noopener" data-goatcounter-click="wp-pdf-${safeSlug}">PDF</a>` : ''}
+          ${p.pdf ? `<a href="${/^https?:/.test(p.pdf) ? p.pdf : base + p.pdf}" target="_blank" rel="noopener" data-goatcounter-click="wp-pdf-${safeSlug}">PDF</a>` : ''}
           ${p.program ? `<a href="${p.program}" target="_blank" rel="noopener" data-goatcounter-click="wp-program-${safeSlug}">${labels.program}</a>` : ''}
           ${p.proceedings ? `<a href="${p.proceedings}" target="_blank" rel="noopener" data-goatcounter-click="wp-proceedings-${safeSlug}">${labels.proceedings}</a>` : ''}
           ${p.ssrn ? `<a href="${p.ssrn}" target="_blank" rel="noopener" data-goatcounter-click="wp-ssrn-${safeSlug}">${labels.ssrn}</a>` : ''}
