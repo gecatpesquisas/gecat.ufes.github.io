@@ -223,9 +223,9 @@
           <article class="curso-carousel-slide">
             <div class="curso-carousel-info">
               <div>
-                <div class="kicker">Curso de extensão · inscrições em breve</div>
+                <div class="kicker">Curso de extensão · em andamento</div>
                 <h2>Contabilidade Pública e Lei de Responsabilidade Fiscal (LRF)</h2>
-                <p>Curso gratuito, semipresencial, com certificado de extensão emitido pela UFES. Início previsto para agosto de 2026.</p>
+                <p>Curso gratuito, semipresencial, com certificado de extensão emitido pela UFES.</p>
                 <div class="curso-carousel-tags">
                   <span>UFES / UnAC</span>
                   <span>12 meses</span>

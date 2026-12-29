@@ -1,16 +1,16 @@
 [
   {
     "year": 2026,
-    "status_pt": "Artigo aceito",
-    "status_en": "Accepted paper",
-    "title": "Impact of KAMs and the Auditor's Opinion on the Decisions of Non-Institutional Investors",
+    "status_pt": "Artigo publicado",
+    "status_en": "Published paper",
+    "title": "Impacto dos Principais Assuntos de Auditoria e da opinião do auditor nas decisões de investidores não institucionais",
     "authors": "FIORIN, M.A.F.; MIRANDA, D.V.; MARQUES, Vagner Antonio",
     "journal": "Revista Contabilidade & Finanças",
     "issn": "1808-057X",
     "area_pt": "Auditoria",
     "area_en": "Auditing",
     "indexing": "Scopus / Web of Science / SciELO / SPELL",
-    "doi": "",
+    "doi": "https://doi.org/10.1590/1808-057x20252313.pt",
     "ssrn": "",
     "journal_url": "https://www.revistas.usp.br/rcf/",
     "metrics": {
@@ -36,8 +36,8 @@
   },
   {
     "year": 2026,
-    "status_pt": "Artigo aceito",
-    "status_en": "Accepted paper",
+    "status_pt": "Artigo publicado",
+    "status_en": "Published paper",
     "title": "Is an International Standard Really International? Evaluating the Effectiveness of Key Audit Matters Standards in Emerging and Developed Markets",
     "authors": "PAIN, P.; MARQUES, V.A.",
     "journal": "Managerial Auditing Journal",
@@ -45,7 +45,7 @@
     "area_pt": "Auditoria",
     "area_en": "Auditing",
     "indexing": "Scopus / Web of Science",
-    "doi": "",
+    "doi": "https://doi.org/10.1108/MAJ-06-2025-4853",
     "ssrn": "",
     "journal_url": "https://www.emerald.com/insight/publication/issn/0268-6902",
     "metrics": {
@@ -70,6 +70,41 @@
     ]
   },
   {
+    "year": 2026,
+    "status_pt": "Artigo publicado",
+    "status_en": "Published paper",
+    "title": "CPC 47, Monitoramento da Receita Federal e tax avoidance nas empresas listadas na B3",
+    "authors": "DECOTÊ, J.V.C.; MARQUES, V.A.",
+    "journal": "Revista de Educação e Pesquisa em Contabilidade",
+    "issn": "1981-8610",
+    "area_pt": "Tributação",
+    "area_en": "Taxation",
+    "indexing": "SPELL",
+    "doi": "https://doi.org/10.17524/repec.v20.e3787",
+    "ssrn": "",
+    "journal_url": "https://www.repec.org.br/",
+    "metrics": {
+      "CAPES": "B",
+      "ABDC": "—",
+      "ABS": "—",
+      "SJR": "—",
+      "JCR": "—",
+      "SPELL": "10% melhores",
+      "Qualis": "A4"
+    },
+    "impact_level": "moderate",
+    "impact_label_pt": "Impacto moderado",
+    "impact_label_en": "Moderate impact",
+    "criterion_pt": "Critério: melhor posição entre CAPES 2025–2028, ABDC, ABS/AJG, JCR, SJR, SPELL e SciELO, conforme metodologia da Área 27.",
+    "criterion_en": "Criterion: best available position across CAPES 2025–2028, ABDC, ABS/AJG, JCR, SJR, SPELL and SciELO, following Area 27 methodology.",
+    "sources": [
+      "http://lattes.cnpq.br/8704491263853222",
+      "https://periodicos-adm.com/",
+      "https://journalranking.org/",
+      "https://www.scimagojr.com/"
+    ]
+  },
+  {
     "year": 2025,
     "status_pt": "Artigo publicado",
     "status_en": "Published paper",
@@ -80,7 +115,7 @@
     "area_pt": "Contabilidade financeira",
     "area_en": "Financial accounting",
     "indexing": "SPELL",
-    "doi": "",
+    "doi": "https://doi.org/10.17524/repec.v19i1.3505",
     "ssrn": "",
     "journal_url": "https://www.repec.org.br/",
     "metrics": {
@@ -115,7 +150,7 @@
     "area_pt": "Governança e mercados",
     "area_en": "Governance and markets",
     "indexing": "Scopus / Web of Science",
-    "doi": "",
+    "doi": "https://doi.org/10.1007/s10997-024-09731-x",
     "ssrn": "",
     "journal_url": "https://link.springer.com/journal/10997",
     "metrics": {
@@ -150,7 +185,7 @@
     "area_pt": "Auditoria",
     "area_en": "Auditing",
     "indexing": "Scopus / Web of Science / SciELO / SPELL",
-    "doi": "https://doi.org/10.1590/1808-057x20241981",
+    "doi": "https://doi.org/10.1590/1808-057x20252190.en",
     "ssrn": "",
     "journal_url": "https://www.revistas.usp.br/rcf/",
     "metrics": {
@@ -185,7 +220,7 @@
     "area_pt": "Finanças e ESG",
     "area_en": "Finance and ESG",
     "indexing": "Scopus",
-    "doi": "",
+    "doi": "https://doi.org/10.1108/AJAR-12-2024-0498",
     "ssrn": "",
     "journal_url": "https://www.emerald.com/insight/publication/issn/2443-4175",
     "metrics": {
@@ -220,7 +255,7 @@
     "area_pt": "Auditoria",
     "area_en": "Auditing",
     "indexing": "SciELO / SPELL",
-    "doi": "",
+    "doi": "https://doi.org/10.11606/issn.1982-6486.rco.2025.226853",
     "ssrn": "",
     "journal_url": "https://www.revistas.usp.br/rco/",
     "metrics": {
@@ -255,7 +290,7 @@
     "area_pt": "Educação contábil",
     "area_en": "Accounting education",
     "indexing": "SPELL",
-    "doi": "",
+    "doi": "https://doi.org/10.18696/reunir.v13i4.1115",
     "ssrn": "",
     "journal_url": "https://reunir.revistas.ufcg.edu.br/",
     "metrics": {
@@ -290,7 +325,7 @@
     "area_pt": "Auditoria",
     "area_en": "Auditing",
     "indexing": "SPELL",
-    "doi": "",
+    "doi": "https://doi.org/10.17524/repec.v18i1.3293",
     "ssrn": "",
     "journal_url": "https://www.repec.org.br/",
     "metrics": {
@@ -325,7 +360,7 @@
     "area_pt": "Tributação e finanças",
     "area_en": "Taxation and finance",
     "indexing": "SPELL",
-    "doi": "",
+    "doi": "https://doi.org/10.22561/cvr.v35i2.8093",
     "ssrn": "",
     "journal_url": "https://revistas.face.ufmg.br/index.php/contabilidadevistaerevista",
     "metrics": {
@@ -360,7 +395,7 @@
     "area_pt": "Auditoria",
     "area_en": "Auditing",
     "indexing": "SciELO / SPELL",
-    "doi": "",
+    "doi": "https://doi.org/10.11606/issn.1982-6486.rco.2024.227391",
     "ssrn": "",
     "journal_url": "https://www.revistas.usp.br/rco/",
     "metrics": {
@@ -395,7 +430,7 @@
     "area_pt": "Finanças corporativas",
     "area_en": "Corporate finance",
     "indexing": "Scopus / Web of Science / SciELO",
-    "doi": "",
+    "doi": "https://doi.org/10.15728/bbr.2022.1223.pt",
     "ssrn": "",
     "journal_url": "https://www.bbronline.com.br/",
     "metrics": {
@@ -430,7 +465,7 @@
     "area_pt": "Auditoria",
     "area_en": "Auditing",
     "indexing": "Scopus / Web of Science / SciELO / SPELL",
-    "doi": "",
+    "doi": "https://doi.org/10.1590/1808-057x20231692.pt",
     "ssrn": "",
     "journal_url": "https://www.revistas.usp.br/rcf/",
     "metrics": {
@@ -465,7 +500,7 @@
     "area_pt": "Auditoria e governança",
     "area_en": "Auditing and governance",
     "indexing": "SPELL",
-    "doi": "",
+    "doi": "https://doi.org/10.51341/cgg.v26i3.3165",
     "ssrn": "",
     "journal_url": "",
     "metrics": {
@@ -500,7 +535,7 @@
     "area_pt": "Tributação",
     "area_en": "Taxation",
     "indexing": "SPELL",
-    "doi": "",
+    "doi": "https://doi.org/10.17524/repec.v16i1.2992",
     "ssrn": "",
     "journal_url": "https://www.repec.org.br/",
     "metrics": {
@@ -535,7 +570,7 @@
     "area_pt": "Tributação",
     "area_en": "Taxation",
     "indexing": "SPELL",
-    "doi": "",
+    "doi": "https://doi.org/10.22561/cvr.v33i2.6796",
     "ssrn": "",
     "journal_url": "https://revistas.face.ufmg.br/index.php/contabilidadevistaerevista",
     "metrics": {
@@ -570,7 +605,7 @@
     "area_pt": "Auditoria",
     "area_en": "Auditing",
     "indexing": "Scopus / Web of Science / SciELO / SPELL",
-    "doi": "",
+    "doi": "https://doi.org/10.1590/1808-057x202112990",
     "ssrn": "",
     "journal_url": "https://www.revistas.usp.br/rcf/",
     "metrics": {
@@ -605,7 +640,7 @@
     "area_pt": "Auditoria",
     "area_en": "Auditing",
     "indexing": "SPELL",
-    "doi": "",
+    "doi": "https://doi.org/10.5007/2175-8069.2021.e76636",
     "ssrn": "",
     "journal_url": "https://periodicos.ufsc.br/index.php/contabilidade",
     "metrics": {
@@ -640,7 +675,7 @@
     "area_pt": "Auditoria",
     "area_en": "Auditing",
     "indexing": "SPELL",
-    "doi": "",
+    "doi": "https://doi.org/10.17524/repec.v15i3.2876",
     "ssrn": "",
     "journal_url": "https://www.repec.org.br/",
     "metrics": {
@@ -675,7 +710,7 @@
     "area_pt": "Finanças",
     "area_en": "Finance",
     "indexing": "SPELL",
-    "doi": "",
+    "doi": "https://doi.org/10.14392/asaa.2021140205",
     "ssrn": "",
     "journal_url": "https://asaa.anpcont.org.br/index.php/asaa",
     "metrics": {
