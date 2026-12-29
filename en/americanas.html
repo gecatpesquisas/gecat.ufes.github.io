@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Did Americanas signal? | GECAT · UFES</title>
+<meta name="description" content="Step-by-step demonstration: did accruals at Americanas show anything abnormal before January 2023?">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Source+Serif+4:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261229i">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/simulator.css?v=1">
+</head>
+<body class="sim"><nav class="site-header">
+  <div class="wrap site-nav">
+    <a class="site-brand" href="../index.html"><img class="site-logo" src="../assets/images/logo-gecat.jpg" alt="GECAT UFES"></a>
+    <div class="site-links">
+      <a href="research.html">Research</a>
+      <a href="people.html">People</a>
+      <a href="publications.html">Publications</a>
+      <a href="working-papers.html">Working Papers</a>
+      <a href="awards.html">Awards</a>
+      <a href="applied-projects.html">Applied Projects</a>
+      <a href="americanas.html">Americanas</a>
+      <a href="contact.html">Contact</a>
+      <a href="../americanas.html">PT</a>
+    </div>
+  </div>
+</nav>
+<header class="hero"><div class="wrap"><div class="label">Accruals lab</div><h1>Did Americanas signal?</h1><p class="lead">Discretionary accruals are used in the accounting literature as red flags. But do they effectively discriminate? The Americanas case lets us test it.</p></div></header>
+
+<section><div class="wrap">
+<h2 class="title">The story in one minute</h2>
+<div class="sim-body am-story">
+<p>On January 11, 2023, Americanas told the market about inconsistencies in its accounting entries. Eight days later, it filed for court-supervised reorganization.</p>
+<p>In June, the company reported two mechanisms. Artificial advertising allowance contracts, known as VPC, totaled BRL 21.7 billion and improved results. Another BRL 18.4 billion in supplier financing, in which the bank pays the supplier and the company pays the bank later, sat in accounts payable instead of debt.</p>
+<p>Later, it redid the 2021 accounts: income of BRL 0.5 billion became a loss of BRL 6.2 billion.</p></div>
+<div class="am-ask" id="am-ask"><p>Before seeing the data: did accruals give any sign?</p><div class="sim-chips"><button type="button" aria-pressed="false">Yes</button><button type="button" aria-pressed="false">No</button><button type="button" aria-pressed="false">Only in some years</button></div></div>
+</div></section>
+
+<section><div class="wrap">
+<figure class="sim-fig am-demo" id="am-demo" tabindex="-1"><b>Figure 1</b><em>Americanas, 2010 to 2021</em>
+<div class="sim-chart" id="am-chart" style="min-height:290px"></div>
+<div class="am-nav"><button type="button" id="am-back">Back</button><button type="button" id="am-next">Next</button><button type="button" id="am-play">Play</button><span id="am-count"></span></div>
+<div class="am-words" aria-live="polite"><h3 id="am-title"></h3><p class="sim-read" id="am-text"></p><p class="sim-note" id="am-guess"></p></div>
+<p class="sim-note"><i>Note.</i> Annual consolidated statements filed with the CVM. Through 2020, Lojas Americanas S.A.; in 2021, Americanas S.A. Peers: 7 to 13 retail companies, depending on the year.</p></figure>
+</div></section>
+
+<section><div class="wrap">
+<h2 class="title">Americanas and its peers, year by year</h2>
+<p class="sim-body">Compare the company with the retail mean without it and with it. Drag the year, tap a table row to change the chart, or start with one of these scenes.</p>
+<div class="sim-chips" id="pn-scenes" style="margin-top:16px"><button type="button" data-scene="jones,2016,0" aria-pressed="false">2016: the accrual stands out</button><button type="button" data-scene="debt,2019,0" aria-pressed="false">2019: the most indebted</button><button type="button" data-scene="debt,2021,0" aria-pressed="false">2021: debt near the mean</button><button type="button" data-scene="debt,2021,1" aria-pressed="false">2021 restated</button></div>
+<div class="pn-grid">
+<figure class="sim-fig"><b>Figure 2</b><em>Americanas, peers without it, and peers with it</em>
+<div class="sim-pick"><label>Indicator<select id="pn-key"></select></label></div>
+<div class="sim-chart" id="pn-chart" style="min-height:300px"></div>
+<div class="pn-bar"><button type="button" id="pn-play">Play</button><label>Year<input type="range" id="pn-year" min="2010" max="2022" step="1" value="2016"><output id="pn-year-out" for="pn-year"></output></label></div>
+<div class="pn-words"><p class="sim-read" id="pn-read" aria-live="polite"></p></div>
+<p class="sim-note"><i>Note.</i> Each gray mark is a peer. Peers off the scale are not shown but enter the mean. The open circle shows the other version of 2021.</p></figure>
+<figure class="sim-fig"><b>Table 1</b><em>All indicators in <span id="pn-head"></span></em>
+<div class="sim-chips" id="pn-version" style="margin-bottom:8px"><button type="button" data-value="published" aria-pressed="true">2021 published</button><button type="button" data-value="fixed" aria-pressed="false">2021 restated</button></div>
+<table class="pn-table"><thead><tr><th></th><th scope="col">Amer.</th><th scope="col">Without</th><th scope="col">With</th><th scope="col">Rank</th></tr></thead><tbody id="pn-body"></tbody></table>
+<p class="sim-note"><i>Note.</i> Without and With are means of retail peers. Rank goes from the largest to the smallest value. Debt and days payable include supplier financing when the firm discloses it. Only Americanas changes in the restated version.</p></figure>
+</div>
+<p class="sim-read" style="margin-top:38px">A high accrual does not prove distortion, and an ordinary one does not guarantee correct numbers. From 2010 to 2019, Americanas was the most indebted firm in the group every year. In 2021, the published statements placed it close to the peer mean, and the restated ones at 74% of assets. Part of the published drop coincides with the combination with B2W, so it cannot be attributed to supplier financing alone.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2 class="title">A signal must discriminate</h2>
+<p class="sim-body">A useful red flag lights up when there is a problem and stays off when there is none. Imagine an auditor who ranks retailers from the largest to the smallest abnormal accrual and checks the first ones. Choose how many can be checked each year.</p>
+<figure class="sim-fig" style="max-width:860px;margin-top:26px"><b>Figure 3</b><em>Place of Americanas in the review queue, 2010 to 2021</em>
+<div class="sim-chips" id="qu-key"><button type="button" data-value="jones" aria-pressed="true">Jones</button><button type="button" data-value="modified" aria-pressed="false">Modified Jones</button><button type="button" data-value="kothari" aria-pressed="false">Kothari</button><button type="button" data-value="dd" aria-pressed="false">Dechow-Dichev</button><button type="button" data-value="debt" aria-pressed="false">Debt to assets</button></div>
+<div class="sim-chart" id="qu-chart" style="min-height:330px"></div>
+<div class="pn-bar"><button type="button" id="qu-play">Play</button><label>Check<input type="range" id="qu-top" min="1" max="10" step="1" value="3"><output id="qu-top-out" for="qu-top"></output></label></div>
+<div class="pn-words"><p class="sim-read" id="qu-read" aria-live="polite"></p></div>
+<p class="sim-note"><i>Note.</i> Each circle is a firm, and the first has the largest value. Americanas is the filled circle, in green for 2021. The gray area shows the firms checked. Only 2021 has a known distortion in these data, so being on the list in other years is not proof of a correct signal.</p></figure>
+<p class="sim-read" style="margin-top:34px">The literature also calls for caution. Dechow, Sloan, and Sweeney (1995) showed that tests have low power for distortions of 1% to 5% of assets. Jones, Krishnan, and Melendrez (2008) found that accrual estimation errors, a measure close to Dechow-Dichev, had the strongest association with fraud and restatements. Peasnell, Pope, and Young (2000), in turn, obtained relatively powerful tests with artificially induced distortions.</p>
+<p class="sim-read" style="margin-top:14px">One firm is not enough to judge a model. The case shows what to ask before trusting a signal: does it separate firms that later corrected their numbers from those that did not?</p>
+</div></section>
+
+<section><div class="wrap">
+<h2 class="title">How we calculate</h2>
+<details><summary>Data and models</summary>
+<p>The data and models are those of Gonçalves, Miranda, and Marques (2026). Each model is estimated by year with all listed non-financial firms, with extremes capped at the 1st and 99th percentiles. The means with and without Americanas were computed for this page with the same data. The corrected 2021 residual uses restated numbers and the coefficients from the published statements.</p>
+<p>Only 2021 appears in both versions. For 2010 to 2020, we show the published numbers, and it is not possible to say here how much of them was distorted. The VPC and supplier financing amounts are as of September 30, 2022, preliminary and unaudited, according to the company.</p></details>
+<details><summary>References</summary><ul>
+<li>Americanas S.A. (2023). <em>Fato relevante</em>, 13 June. Coverage: <a href="https://agenciabrasil.ebc.com.br/geral/noticia/2023-06/fraude-na-americanas-lucro-ficticio-foi-de-r-253-bilhoes/" target="_blank" rel="noopener">Agência Brasil</a></li>
+<li>Dechow, P. M., Sloan, R. G., & Sweeney, A. P. (1995). Detecting earnings management. <em>The Accounting Review, 70(2), 193–225</em>. <a href="https://doi.org/10.2308/tar-9505096112" target="_blank" rel="noopener">DOI</a></li>
+<li>Gonçalves, I. Q., Miranda, R. G., & Marques, V. A. (2026). O que os indicadores econômico-financeiros e as anomalias dos accruals mostravam na Americanas em relação aos pares? <em>IV Congresso Interinstitucional de Contabilidade e Controladoria (CINCO)</em>.</li>
+<li>Dating of the 2014 to 2016 recession: CODACE/FGV, cited in <a href="https://blogdoibre.fgv.br/node/471" target="_blank" rel="noopener">Blog do IBRE</a></li>
+<li>Jones, J. J. (1991). Earnings management during import relief investigations. <em>Journal of Accounting Research, 29(2), 193–228</em>. <a href="https://doi.org/10.2307/2491047" target="_blank" rel="noopener">DOI</a></li>
+<li>Jones, K. L., Krishnan, G. V., & Melendrez, K. D. (2008). Do models of discretionary accruals detect actual cases of fraudulent and restated earnings? An empirical analysis. <em>Contemporary Accounting Research, 25(2), 499–531</em>. <a href="https://doi.org/10.1506/car.25.2.8" target="_blank" rel="noopener">DOI</a></li>
+<li>Peasnell, K. V., Pope, P. F., & Young, S. (2000). Detecting earnings management using cross-sectional abnormal accruals models. <em>Accounting and Business Research, 30(4), 313–326</em>. <a href="https://doi.org/10.1080/00014788.2000.9728949" target="_blank" rel="noopener">DOI</a></li>
+</ul></details>
+</div></section>
+<script src="../assets/js/americanas.js?v=1" defer></script>
+<script src="../assets/js/americanas-panel.js?v=1" defer></script>
+<footer class="footer"><div class="wrap"><strong>GECAT · UFES</strong><br>Research Group on Accounting, Auditing and Taxation · Federal University of Espírito Santo</div></footer>
+<script src="../assets/js/analytics.js?v=20261229h" defer></script>
+<script data-goatcounter="https://gecat.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
