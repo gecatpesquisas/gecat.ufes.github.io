@@ -719,7 +719,7 @@ a{color:var(--teal)}
 /* chamada do caso Americanas na página inicial */
 .caso-wrap{margin-top:34px;margin-bottom:10px}
 .caso-slide{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding:44px 56px;background:#0e3a3f;color:#fff;text-decoration:none}
-.caso-text strong{display:block;font-weight:900;font-size:clamp(2rem,4.4vw,3.5rem);line-height:1.02;letter-spacing:-.03em}
+.caso-text strong{display:block;font-weight:900;font-size:clamp(1.85rem,3.5vw,2.8rem);line-height:1.05;letter-spacing:-.03em}
 .caso-text>span{display:block;margin-top:18px;color:#d5e6e6;line-height:1.5;font-size:1.06rem}
 .caso-text em{display:inline-block;margin-top:22px;font-style:normal;font-weight:800;color:#d9f99d;border-bottom:2px solid #d9f99d;padding-bottom:3px}
 .caso-slide:hover em{border-bottom-width:4px;padding-bottom:1px}
